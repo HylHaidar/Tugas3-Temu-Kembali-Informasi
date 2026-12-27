@@ -1,0 +1,15 @@
+qid,query,kriteria_relevan,pola_regex
+Q1,transfer pemain Chelsea,Berita inti membahas Chelsea DAN transfer/rekrutmen/kontrak pemain,chelsea;transfer|rekrut|boyong|datangkan|gabung|kontrak
+Q2,kontrak baru Manchester City,Berita inti membahas Manchester City DAN kontrak/perpanjangan,manchester city;kontrak|perpanjang
+Q3,Liverpool menang,Berita inti membahas Liverpool DAN kemenangan,liverpool;menang|kalahkan|kemenangan
+Q4,Arsenal puncak klasemen,Berita inti membahas Arsenal DAN puncak/klasemen,arsenal;puncak|klasemen
+Q5,Haaland,Berita inti menyebut Haaland,haaland
+Q6,Isak Liverpool,Berita inti menyebut Isak,isak
+Q7,Carrick Manchester United,Berita inti menyebut Carrick,carrick
+Q8,laga imbang,Berita inti membahas hasil seri/imbang,imbang|2-2|1-1
+Q9,pemain cedera,Berita inti membahas cedera,cedera
+Q10,hengkang dari klub,Berita inti membahas pemain hengkang/meninggalkan klub,hengkang|tinggalkan|pergi|pamit
+Q11,Tottenham Hotspur,Berita inti menyebut Tottenham,tottenham
+Q12,Newcastle United,Berita inti menyebut Newcastle,newcastle
+Q13,Arne Slot,Berita inti menyebut Slot,\bslot\b
+Q14,kiper,Berita inti membahas kiper,kiper
